@@ -1,5 +1,3 @@
-# Night-Ronin
-Night Ronin – a 2D samurai fighting game written in pure Intel 8086 Assembly (TASM), VGA 640x480. Play it with one click via the bundled DOSBox.
 # 🥷 Night Ronin
 
 **Samurai vs Demona: Fight for Honor** — a 2D side-view fighting game written entirely in **Intel 8086 Assembly** (TASM), running in VGA graphics mode 12h (640×480, 16 colors).
@@ -99,7 +97,15 @@ CD FINAL
 BUILD
 ```
 
-When you see `BUILD SUCCESSFUL`, the game is created as `NIGHTRON.EXE`. Copy it to `NightRonin_Game/GAME/` to play it through `PLAY.bat`.
+When you see `BUILD SUCCESSFUL`, the game is created as `NIGHTRON.EXE`. To run it the traditional way inside DOS/DOSBox, just type:
+
+```
+NIGHTRONIN
+```
+
+(DOS keeps only the first 8 characters of a file name, so `NIGHTRONIN` and `NIGHTRON` start the same file.)
+
+To play it through `PLAY.bat` instead, copy `NIGHTRON.EXE` to `NightRonin_Game/GAME/`.
 
 ---
 
@@ -131,7 +137,7 @@ Night-Ronin/
 
 ## 📜 Credits and licenses
 
-- Game design and code: **Manar Abdel Hady Mohamed**, **Wesam Mohamed El-Sayed**
+- Game design and code: **Manar Abdel Hady Mohamed**, **Wesam Mohamed El-Sayed**, **Nada Momtaz Mohamed**
 - Emulator: [DOSBox Staging](https://dosbox-staging.github.io/), distributed under the GNU GPL. Its license files are kept inside the `DOSBox/` folder.
 - Borland TASM / TLINK are **not** distributed here.
 
