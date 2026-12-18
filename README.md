@@ -5,7 +5,7 @@ Night Ronin – a 2D samurai fighting game written in pure Intel 8086 Assembly (
 **Samurai vs Demona: Fight for Honor** — a 2D side-view fighting game written entirely in **Intel 8086 Assembly** (TASM), running in VGA graphics mode 12h (640×480, 16 colors).
 
 > Course: **Assembly** · Faculty of Computers and Information Science, **Mansoura University** · Instructor: **Dr. Sara El-Metwally**
-> Team: **Manar Abdel Hady Mohamed**, **Wesam Mohamed El-Sayed** ,**Nada Momtaz Mohamed **
+> Team: **Manar Abdel Hady Mohamed**, **Wesam Mohamed El-Sayed** ,**Nada Momtaz Mohamed**
 
 ---
 
